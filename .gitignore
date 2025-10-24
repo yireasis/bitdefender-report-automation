@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+output/
+*.pyc
+*.csv
+*.docx
+.DS_Store
